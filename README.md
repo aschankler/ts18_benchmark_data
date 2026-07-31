@@ -15,3 +15,7 @@ Data is organized into three directories:
 Each directory contains a compressed folder of all calculation output and whitespace delimited files containing extracted energies.
 Files named `atm_*_energy.dat` contain free atom data, files named `dimer_*_energy.dat` contain both dimer data and free atom data with bases functions around a second center for counterpoise corrections.
 
+## Perovskites
+
+This directory contains experimental starting structures, a compressed folder of all calculation outputs, and the geometries relaxed using each method.
+
