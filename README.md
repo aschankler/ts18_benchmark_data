@@ -15,6 +15,24 @@ Data is organized into three directories:
 Each directory contains a compressed folder of all calculation output and whitespace delimited files containing extracted energies.
 Files named `atm_*_energy.dat` contain free atom data, files named `dimer_*_energy.dat` contain both dimer data and free atom data with bases functions around a second center for counterpoise corrections.
 
+## Periodic solids
+
+The data includes unit cell optimizations in `vc_relax` and data for fitting equations of state in `eos_fits`.
+The `vc_relax` data was not used directly in the manuscript, but was used to set the $c/a$ parameter for materials in the with the wurtzite structure.
+Each directory is divided into `alkali_halides` (used in Figure 5) and `semiconductors` that do not contain alkali elements (used in Figure 4).
+
+The `vc_relax` directories contain:
+
+- `raw_output`: all FHI-aims input and output files
+- `final_geometries`: the relaxed geometry for each calculation
+- `volume.csv`: the unit cell lattice parameters and volume for each relaxed geometry
+
+The `eos_fit` directories contain:
+
+- `raw_output`: all FHI-aims input and output calculations of strained structures
+- `results`: structures and energies for each strained structure
+- `fits`: coefficients for equation-of-state fits
+
 ## Perovskites
 
 This directory contains experimental starting structures, a compressed folder of all calculation outputs, and the geometries relaxed using each method.
